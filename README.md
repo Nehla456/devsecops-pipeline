@@ -31,6 +31,10 @@ python -m pip install -r requirements-dev.txt
 python -m pytest -v
 ```
 
+## Limitations
+
+- I work alone, so pull requests need no approval. A real team would require at least one reviewer.
+
 ## Credits
 
 The project idea comes from Abhishek Veeramalla's video [5 DevOps Projects to build an Impressive profile in 2027](https://www.youtube.com/watch?v=HtHMWR5pzl0).
