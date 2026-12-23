@@ -1,9 +1,7 @@
-DevSecOps pipeline
 # DevSecOps pipeline
 
 A small service catalogue API, built with FastAPI. The goal is a pipeline that checks every change for security problems before it is deployed.
 
-## Why
 
 ## Why
 
