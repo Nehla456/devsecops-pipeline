@@ -25,4 +25,5 @@ Use Betterleaks, pinned to v2.0.3, on the laptop and in CI. A scanner is only us
 - Commands and flags can change between versions, so upgrades need testing.
 - It has fewer users than Gitleaks, so there is less help online.
 - A scanner only finds patterns it knows, so it can still miss a secret.
+- Checked on 2026-12-31: GitHub lists malware advisories for two macOS npm packages of Betterleaks 2.0 release candidates (GHSA-5cr9-vm24-6jcj, GHSA-g6rw-rh6x-qfc3). The maintainer says they are false positives, and the appeal is open. They do not name the Python package or v2.0.3 used here. To limit the risk, the version is pinned and the CI job has read-only access and no secrets.
 - We would go back to Gitleaks or try another tool if Betterleaks stopped being maintained or gave too many false alarms.
